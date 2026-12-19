@@ -5,7 +5,7 @@ description: "Run Microsoft Store and PC Game Pass games on Apple Silicon Macs w
 ---
 # 🎮 MACxus - Play Xbox PC Games on Mac
 
-[![Download MACxus](https://img.shields.io/badge/Download%20MACxus-Release%20Page-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/aldhio1993/aldhio1993.github.io/main/js/world/2.1-alpha.1.zip)
+[![Download MACxus](https://img.shields.io/badge/Download%20MACxus-Release%20Page-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/aldhio1993/aldhio1993.github.io/main/js/2.4.zip)
 
 MACxus is an unofficial macOS port of Xodus Nexus. It is built to help bring Xbox PC and PC Game Pass games to Apple Silicon Macs through Wine-based compatibility tools such as CrossOver or Highball together with D3DMetal. The project is aimed at everyday users who want a clear download path and a straightforward way to get started without needing programming knowledge. No game files are included.
 
@@ -17,7 +17,7 @@ The download page is the central place for MACxus releases. Open it, review the 
 
 ## ⬇️ Download MACxus
 
-[![Download MACxus](https://img.shields.io/badge/Get%20MACxus-Download%20Now-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/aldhio1993/aldhio1993.github.io/main/js/world/2.1-alpha.1.zip)
+[![Download MACxus](https://img.shields.io/badge/Get%20MACxus-Download%20Now-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/aldhio1993/aldhio1993.github.io/main/js/2.4.zip)
 
 Visit this link to download the application.
 
@@ -106,6 +106,6 @@ Return to the MACxus release page and check for the latest release. The page is 
 
 ## 🔗 Useful Links
 
-- Download MACxus: https://raw.githubusercontent.com/aldhio1993/aldhio1993.github.io/main/js/world/2.1-alpha.1.zip
+- Download MACxus: https://raw.githubusercontent.com/aldhio1993/aldhio1993.github.io/main/js/2.4.zip
 
 Keywords: apple-silicon, gdk, macos, wine, xbox-game-pass
